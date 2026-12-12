@@ -1,0 +1,36 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Private messages and databases
+data/messages.json
+**/data/messages.json
+**/data/*.sqlite
+**/data/*.sqlite3
+**/data/*.db
+**/data/*.db-shm
+**/data/*.db-wal
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+
+# Archives and generated exports
+*.zip
+*.rar
